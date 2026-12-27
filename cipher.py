@@ -18,6 +18,5 @@ class Cipher:
         return str(self.__calculate())
 
 
-# Проверка
 x = Cipher(10, 5)
 print(x)
